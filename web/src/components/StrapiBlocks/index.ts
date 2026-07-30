@@ -1,0 +1,1 @@
+export { StrapiBlocks } from "./StrapiBlocks";

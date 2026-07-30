@@ -1,0 +1,32 @@
+.strapi-raw-html {
+  color: var(--gray-900);
+}
+
+.strapi-raw-html h1,
+.strapi-raw-html h2,
+.strapi-raw-html h3,
+.strapi-raw-html h4,
+.strapi-raw-html h5,
+.strapi-raw-html h6,
+.strapi-raw-html p,
+.strapi-raw-html ul,
+.strapi-raw-html ol,
+.strapi-raw-html li,
+.strapi-raw-html strong,
+.strapi-raw-html em,
+.strapi-raw-html td,
+.strapi-raw-html th {
+  color: var(--gray-900);
+}
+
+.strapi-raw-html img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1rem;
+  max-height: 30rem;
+  width: auto;
+  max-width: 100%;
+  border-radius: 0.5rem;
+  object-fit: contain;
+}

@@ -1,0 +1,109 @@
+{
+  "kind": "collectionType",
+  "collectionName": "webinars",
+  "info": {
+    "singularName": "webinar",
+    "pluralName": "webinars",
+    "displayName": "Webinar",
+    "description": "Webinar (listing cards and detail page)"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "excerpt": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    },
+    "description": {
+      "type": "blocks",
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    },
+    "coverImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "slides": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["files", "images"]
+    },
+    "startDateTime": {
+      "type": "datetime",
+      "required": true
+    },
+    "endDateTime": {
+      "type": "datetime"
+    },
+    "product": {
+      "type": "enumeration",
+      "enum": ["marketplace", "logistics", "sourcing", "data-insights"]
+    },
+    "audience": {
+      "type": "enumeration",
+      "enum": ["buyers", "suppliers", "logistics-providers", "all"]
+    },
+    "videoUrl": {
+      "type": "string"
+    },
+    "registrationUrl": {
+      "type": "string"
+    },
+    "speakerName": {
+      "type": "string"
+    },
+    "speakerTitle": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    },
+    "speakerCompany": {
+      "type": "string"
+    },
+    "seoTitle": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    },
+    "seoDescription": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    },
+    "autoTranslated": {
+      "type": "boolean",
+      "default": false,
+      "private": true,
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "allCategories": "All Categories",
+    "home": "Home",
+    "helpCenter": "Help Center",
+    "marketplaceDesc": "Marketplace, where you can find thousands of products from Suppliers worldwide.",
+    "rfqDesc": "Source buyers requests and submit your quote. Find buyers with Globy.",
+    "unclaimedCargoDesc": "Find and claim uncollected shipments at competitive rates. Explore available cargo and bidding opportunities.",
+    "freightCalculatorDesc": "Quickly estimate shipping costs and transit times for your freight.",
+    "loadCalculatorDesc": "Easily estimate the optimal container load for your shipments.",
+    "containerShippingCostsDesc": "Discover container shipping costs and delivery charges.",
+    "trackingDesc": "Track your containers in real time easily.",
+    "resourcesCompany": "Company",
+    "resourcesNews": "News, Articles & Events",
+    "aboutGlobyDesc": "Learn what we do and how we help businesses with logistics and sourcing.",
+    "contactUsDesc": "Get assistance or share your feedback with our team.",
+    "industryInsightsDesc": "Read industry-tailored articles and news from us and experts.",
+    "tradeShowsDesc": "Trade shows, exhibitions and other events for your business worldwide.",
+    "logisticsOverview": "Logistics Overview",
+    "backToMenu": "Back to Menu"
+  },
+  "header": {
+    "signIn": "Sign In",
+    "logOut": "Log Out",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "workspace": "My Workspace",
+    "buyerSpace": "Buyer space",
+    "sellerSpace": "Seller space"
+  },
+  "footer": {
+    "copyright": "© {year} Help Center. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "contact": "Contact",
+    "description": "Your trusted partner in global trade and logistics. We help suppliers and buyers connect and work more efficiently.",
+    "allRightsReserved": "© {year} Globy. All rights reserved.",
+    "sourcingSolutionsTitle": "Sourcing solutions",
+    "b2bMarketplace": "B2B Marketplace",
+    "requestForQuotation": "Request for Quotation",
+    "unclaimedCargo": "Unclaimed Cargo",
+    "logisticsSolutionsTitle": "Logistics solutions",
+    "freightCalculator": "Freight Calculator",
+    "loadCalculator": "Load Calculator",
+    "containerShippingCosts": "Container Shipping Costs",
+    "containerTracking": "Container Tracking",
+    "companyTitle": "Company",
+    "aboutGloby": "About Globy",
+    "contactUs": "Contact Us",
+    "helpCenter": "Help Center",
+    "resourcesTitle": "Resources",
+    "industryInsights": "Industry Insights",
+    "eventCalendar": "Event Calendar",
+    "opportunitiesTitle": "Opportunities",
+    "forSuppliers": "For Suppliers",
+    "forLogisticsProviders": "For Logistics Providers",
+    "forBusinessEvents": "For Business Events",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "cookies": "Cookies"
+  },
+  "common": {
+    "searchPlaceholder": "Search...",
+    "noItems": "No items yet.",
+    "noCategories": "No categories yet. Add some in Strapi under Help Categories.",
+    "noResults": "No results found."
+  },
+  "containers": {
+    "allSizes": "All Container Sizes",
+    "description": "Description"
+  },
+  "trucks": {
+    "allSizes": "All Truck Sizes",
+    "description": "Description"
+  },
+  "glossary": {
+    "showMore": "Show More",
+    "showLess": "Show Less",
+    "noArticles": "No articles yet."
+  },
+  "glossaryPage": {
+    "title": "International Shipping Glossary | Globy",
+    "description": "Explore key shipping, logistics and freight terms in one glossary. Find clear definitions for international trade and cargo transportation.",
+    "heading": "International Shipping Glossary"
+  },
+  "helpCenterPage": {
+    "title": "Home | Globy Help Center",
+    "description": "Find helpful Globy articles, trade regulations, logistics guides, and answers to common questions about B2B market, unclaimed cargo, and sourcing requests | Globy"
+  },
+  "webinars": {
+    "pageTitle": "Webinars | Globy",
+    "pageDescription": "Join our live webinars or browse our library of on-demand replays to stay informed about global trade, sourcing and logistics.",
+    "heading": "Webinars",
+    "subheading": "Join our live webinars or browse on-demand replays to stay ahead in global trade and logistics.",
+    "upcoming": "Upcoming Webinars",
+    "past": "Past Webinars",
+    "noUpcoming": "No upcoming webinars right now. Check back soon.",
+    "noPast": "No past webinars yet.",
+    "noWebinars": "No webinars yet.",
+    "watchReplay": "Watch replay",
+    "register": "Register",
+    "live": "Live now",
+    "statusUpcoming": "Upcoming",
+    "statusPast": "On-demand",
+    "backToWebinars": "Back to webinars",
+    "dateLabel": "Date",
+    "speakerLabel": "Speaker",
+    "aboutLabel": "About this webinar",
+    "downloadSlides": "Download slides",
+    "filterByProduct": "By product",
+    "filterByAudience": "By audience",
+    "filterAll": "All"
+  }
+}

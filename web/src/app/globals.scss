@@ -1,0 +1,27 @@
+@use '../styles/variables' as *;
+
+@font-face {
+  font-family: 'Switzer';
+  src: url('../assets/fonts/switzer/Switzer-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Switzer';
+  src: url('../assets/fonts/switzer/Switzer-VariableItalic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Switzer', var(--font-sans), sans-serif;
+  color: var(--gray-900);
+  background: #ffffff;
+}

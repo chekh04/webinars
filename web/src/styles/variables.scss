@@ -1,0 +1,116 @@
+:root {
+  --text-on-primary: #ffffff;
+  --text-color: #000000;
+  --disabled-bg: #e0e0e0;
+  --disabled-text: #9e9e9e;
+  --blue-border: #cfdeff;
+  --light-blue: #e5f2fd;
+
+  --brand-primary-25: #f5f9ff;
+  --brand-primary-50: #ebf4ff;
+  --brand-primary-100: #cde1fe;
+  --brand-primary-200: #a4c7fe;
+  --brand-primary-300: #7ba9fe;
+  --brand-primary-400: #497cfe;
+  --brand-primary-450: #146aff;
+  --brand-primary-500: #005dff;
+  --brand-primary-600: #0042eb;
+  --brand-primary-700: #0036cc;
+  --brand-primary-800: #0029a3;
+  --brand-primary-900: #022683;
+
+  --gray-25: #fcfcfd;
+  --gray-50: #f9fafb;
+  --gray-100: #f2f4f7;
+  --gray-200: #e4e7ec;
+  --gray-300: #d0d5dd;
+  --gray-325: #d0d0d0;
+  --gray-350: #c6d1e2;
+  --gray-375: #cfdeff;
+  --gray-400: #98a2b3;
+  --gray-500: #667085;
+  --gray-600: #475467;
+  --gray-700: #344054;
+  --gray-800: #182230;
+  --gray-900: #101828;
+
+  --color-teal-25: #f6fefc;
+  --color-teal-50: #e3fff8;
+  --color-teal-100: #ccfbef;
+  --color-teal-150: #96d9cf;
+  --color-teal-200: #99f6e0;
+  --color-teal-300: #5fe9d0;
+  --color-teal-400: #2ed3b7;
+  --color-teal-450: #77cfc2;
+  --color-teal-500: #15b79e;
+  --color-teal-600: #0e9384;
+  --color-teal-700: #107569;
+  --color-teal-800: #125d56;
+  --color-teal-900: #134e48;
+  --color-teal-1000: #60b8ae;
+  --color-teal-1100: #e2f4ef;
+
+  --actions-success-25: #eaf7ec;
+  --actions-success-50: #edfcf2;
+  --actions-success-100: #d3f8df;
+  --actions-success-200: #aaf0c4;
+  --actions-success-400: #22c55e;
+  --actions-success-500: #16b364;
+  --actions-success-700: #087443;
+
+  --actions-warning-25: #fffcf5;
+  --actions-warning-50: #fffaeb;
+  --actions-warning-100: #fef0c7;
+  --actions-warning-200: #fedf89;
+  --actions-warning-300: #fec84b;
+  --actions-warning-500: #f79009;
+  --actions-warning-600: #dc6803;
+  --actions-warning-700: #b54708;
+  --actions-warning-800: #93370d;
+
+  --actions-error-500: #f04438;
+
+  --color-blue-100: #dbebff;
+
+  --color-violet-50: #f5f3ff;
+  --color-violet-100: #ece9fe;
+  --color-violet-200: #ddd6fe;
+  --color-violet-500: #875bf7;
+  --color-violet-700: #6927da;
+
+  --color-yellow-500: #eaaa08;
+
+  /* Spacings */
+  --spacing-xxs: 0.125rem;
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.375rem;
+  --spacing-md: 0.5rem;
+  --spacing-lg: 0.75rem;
+  --spacing-xl: 1rem;
+  --spacing-2xl: 1.25rem;
+  --spacing-3xl: 1.5rem;
+  --spacing-4xl: 2rem;
+  --spacing-5xl: 2.5rem;
+  --spacing-6xl: 3rem;
+  --spacing-7xl: 4rem;
+  --spacing-8xl: 5rem;
+  --spacing-9xl: 6rem;
+  --spacing-10xl: 7rem;
+  --spacing-11xl: 8rem;
+  --spacing-12xl: 10rem;
+
+  /* Radiuses */
+  --radius-none: 0;
+  --radius-xxs: 2px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 20px;
+  --radius-4xl: 24px;
+  --radius-5xl: 32px;
+  --radius-6xl: 36px;
+  --radius-full: 100%;
+}

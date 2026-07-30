@@ -1,0 +1,21 @@
+node_modules
+.git
+.gitignore
+*.log
+.DS_Store
+
+# web
+web/node_modules
+web/.next
+web/.env*
+
+# cms
+cms/node_modules
+cms/dist
+cms/build
+cms/.tmp
+cms/.cache
+cms/exports
+cms/public/uploads/*
+cms/.env
+cms/.env.*

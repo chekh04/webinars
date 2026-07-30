@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "allCategories": "Tüm Kategoriler",
+    "home": "Ana Sayfa",
+    "helpCenter": "Yardım Merkezi",
+    "marketplaceDesc": "Dünya çapındaki Tedarikçilerden binlerce ürün bulabileceğiniz Marketplace.",
+    "rfqDesc": "Alıcı taleplerini kaynak alın ve teklifinizi gönderin. Globy ile alıcı bulun.",
+    "unclaimedCargoDesc": "Tahsil edilmemiş gönderileri rekabetçi fiyatlarla bulun ve talep edin.",
+    "freightCalculatorDesc": "Navlunuz için nakliye maliyetlerini ve transit sürelerini hızlıca tahmin edin.",
+    "loadCalculatorDesc": "Gönderileriniz için en uygun konteyner yükünü kolayca tahmin edin.",
+    "containerShippingCostsDesc": "Konteyner nakliye maliyetlerini ve teslimat ücretlerini keşfedin.",
+    "trackingDesc": "Konteynerlerinizi gerçek zamanlı olarak kolayca takip edin.",
+    "resourcesCompany": "Şirket",
+    "resourcesNews": "Haberler, Makaleler ve Etkinlikler",
+    "aboutGlobyDesc": "Ne yaptığımızı ve işletmelere nasıl yardımcı olduğumuzu öğrenin.",
+    "contactUsDesc": "Yardım alın veya geri bildiriminizi ekibimizle paylaşın.",
+    "industryInsightsDesc": "Bizden ve uzmanlardan sektöre özel makaleler ve haberler okuyun.",
+    "tradeShowsDesc": "İşiniz için dünya çapında ticari fuarlar, sergiler ve diğer etkinlikler.",
+    "logisticsOverview": "Lojistik Genel Bakış",
+    "backToMenu": "Menüye Dön"
+  },
+  "header": {
+    "signIn": "Giriş Yap",
+    "logOut": "Çıkış Yap",
+    "messages": "Mesajlar",
+    "notifications": "Bildirimler",
+    "settings": "Ayarlar",
+    "workspace": "Çalışma Alanım",
+    "buyerSpace": "Alıcı alanı",
+    "sellerSpace": "Satıcı alanı"
+  },
+  "footer": {
+    "copyright": "© {year} Yardım Merkezi. Tüm hakları saklıdır.",
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfService": "Hizmet Şartları",
+    "contact": "İletişim",
+    "description": "Küresel ticaret ve lojistikte güvenilir ortağınız. Tedarikçiler ve alıcıların bağlanmasına ve daha verimli çalışmasına yardımcı oluyoruz.",
+    "allRightsReserved": "© {year} Globy. Tüm hakları saklıdır.",
+    "sourcingSolutionsTitle": "Tedarik çözümleri",
+    "b2bMarketplace": "B2B Pazar Yeri",
+    "requestForQuotation": "Teklif Talebi",
+    "unclaimedCargo": "Talep Edilmemiş Kargo",
+    "logisticsSolutionsTitle": "Lojistik çözümleri",
+    "freightCalculator": "Navlun Hesaplayıcı",
+    "loadCalculator": "Yük Hesaplayıcı",
+    "containerShippingCosts": "Konteyner Nakliye Maliyetleri",
+    "containerTracking": "Konteyner Takibi",
+    "companyTitle": "Şirket",
+    "aboutGloby": "Globy Hakkında",
+    "contactUs": "Bize Ulaşın",
+    "helpCenter": "Yardım Merkezi",
+    "resourcesTitle": "Kaynaklar",
+    "industryInsights": "Sektör Görüşleri",
+    "eventCalendar": "Etkinlik Takvimi",
+    "opportunitiesTitle": "Fırsatlar",
+    "forSuppliers": "Tedarikçiler İçin",
+    "forLogisticsProviders": "Lojistik Sağlayıcılar İçin",
+    "forBusinessEvents": "İş Etkinlikleri İçin",
+    "terms": "Şartlar",
+    "privacy": "Gizlilik",
+    "cookies": "Çerezler"
+  },
+  "common": {
+    "searchPlaceholder": "Ara...",
+    "noItems": "Henüz öğe yok.",
+    "noCategories": "Henüz kategori yok. Strapi'ye ekleyin.",
+    "noResults": "Sonuç bulunamadı."
+  },
+  "containers": {
+    "allSizes": "Tüm Konteyner Boyutları",
+    "description": "Açıklama"
+  },
+  "trucks": {
+    "allSizes": "Tüm Kamyon Boyutları",
+    "description": "Açıklama"
+  },
+  "glossary": {
+    "showMore": "Daha Fazla Göster",
+    "showLess": "Daha Az Göster",
+    "noArticles": "Henüz makale yok."
+  },
+  "glossaryPage": {
+    "title": "Uluslararası Taşımacılık Terimleri Sözlüğü | Globy",
+    "description": "Nakliye, lojistik ve yük taşımacılığına dair temel terimleri tek bir sözlükte inceleyin. Uluslararası ticaret için net açıklamalar bulun.",
+    "heading": "Uluslararası Taşımacılık Terimleri Sözlüğü"
+  },
+  "helpCenterPage": {
+    "title": "Ana Sayfa | Globy Yardım Merkezi",
+    "description": "Globy makaleleri, ticaret düzenlemeleri, lojistik rehberleri ve B2B pazarı, sahipsiz kargo ve tedarik talepleri hakkında sık sorulan sorulara yanıtlar bulun | Globy"
+  },
+  "webinars": {
+    "pageTitle": "Web Seminerleri | Globy",
+    "pageDescription": "Canlı web seminerlerimize katılın veya küresel ticaret, tedarik ve lojistik hakkında bilgi sahibi olmak için talep üzerine tekrarlar kütüphanemize göz atın.",
+    "heading": "Web Seminerleri",
+    "subheading": "Canlı web seminerlerimize katılın veya talep üzerine tekrarları izleyerek küresel ticaret ve lojistikte öne geçin.",
+    "upcoming": "Yaklaşan Web Seminerleri",
+    "past": "Geçmiş Web Seminerleri",
+    "noUpcoming": "Şu anda yaklaşan web semineri yok. Daha sonra tekrar kontrol edin.",
+    "noPast": "Henüz geçmiş web semineri yok.",
+    "noWebinars": "Henüz web semineri yok.",
+    "watchReplay": "Tekrarı izle",
+    "register": "Kayıt ol",
+    "live": "Canlı",
+    "statusUpcoming": "Yaklaşan",
+    "statusPast": "Talep üzerine",
+    "backToWebinars": "Web seminerlerine dön",
+    "dateLabel": "Tarih",
+    "speakerLabel": "Konuşmacı",
+    "aboutLabel": "Bu web semineri hakkında",
+    "downloadSlides": "Sunumu indir",
+    "filterByProduct": "Ürüne göre",
+    "filterByAudience": "Kitleye göre",
+    "filterAll": "Tümü"
+  }
+}

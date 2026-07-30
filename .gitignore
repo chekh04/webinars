@@ -1,0 +1,45 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Next.js
+.next
+**/.next
+out
+
+# Strapi
+cms/.tmp
+cms/.cache
+cms/build
+cms/dist
+cms/.strapi
+cms/.strapi-updater.json
+cms/license.txt
+cms/exports
+cms/public/uploads/*
+!cms/public/uploads/.gitkeep
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+cms/.env
+web/.env.local
+
+# DB / logs
+*.sqlite
+*.db
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# OS / tooling
+.DS_Store
+.turbo
+.idea
+.claude
+
+CLAUDE.md

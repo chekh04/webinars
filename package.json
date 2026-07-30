@@ -1,0 +1,29 @@
+{
+  "name": "webinar-pages",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix web",
+    "dev:web": "npm run dev --prefix web",
+    "dev:cms": "npm run develop --prefix cms",
+    "build": "npm run build --prefix web && npm run build --prefix cms",
+    "build:web": "npm run build --prefix web",
+    "build:cms": "npm run build --prefix cms",
+    "start:web": "npm run start --prefix web",
+    "start:cms": "npm run start --prefix cms",
+    "version:patch": "npm version patch --prefix web --no-git-tag-version && npm version patch --prefix cms --no-git-tag-version && npm version minor --no-git-tag-version",
+    "version:minor": "npm version minor --prefix web --no-git-tag-version && npm version minor --prefix cms --no-git-tag-version && npm version minor --no-git-tag-version",
+    "version:major": "npm version major --prefix web --no-git-tag-version && npm version major --prefix cms --no-git-tag-version && npm version minor --no-git-tag-version",
+    "prepare": "husky"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0"
+  },
+  "lint-staged": {
+    "web/src/**/*.{ts,tsx}": "bash -c 'cd web && npx eslint --fix \"$@\"' --"
+  }
+}

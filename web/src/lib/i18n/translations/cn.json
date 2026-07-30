@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "allCategories": "所有类别",
+    "home": "首页",
+    "helpCenter": "帮助中心",
+    "marketplaceDesc": "市场，您可以在这里找到来自全球供应商的数千种产品。",
+    "rfqDesc": "获取买家需求并提交报价。通过Globy找到买家。",
+    "unclaimedCargoDesc": "以具有竞争力的价格查找和认领未收取的货物。",
+    "freightCalculatorDesc": "快速估算货运的运输成本和运输时间。",
+    "loadCalculatorDesc": "轻松估算货物的最佳集装箱装载量。",
+    "containerShippingCostsDesc": "了解集装箱运输费用和配送费用。",
+    "trackingDesc": "轻松实时追踪您的集装箱。",
+    "resourcesCompany": "公司",
+    "resourcesNews": "新闻、文章和活动",
+    "aboutGlobyDesc": "了解我们的工作以及我们如何帮助企业。",
+    "contactUsDesc": "获取帮助或与我们的团队分享您的反馈。",
+    "industryInsightsDesc": "阅读来自我们和专家的行业定制文章和新闻。",
+    "tradeShowsDesc": "全球各地面向您企业的贸易展览、博览会和其他活动。",
+    "logisticsOverview": "物流概览",
+    "backToMenu": "返回菜单"
+  },
+  "header": {
+    "signIn": "登录",
+    "logOut": "退出登录",
+    "messages": "消息",
+    "notifications": "通知",
+    "settings": "设置",
+    "workspace": "我的工作台",
+    "buyerSpace": "买家空间",
+    "sellerSpace": "卖家空间"
+  },
+  "footer": {
+    "copyright": "© {year} 帮助中心。保留所有权利。",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "contact": "联系我们",
+    "description": "您在全球贸易和物流领域值得信赖的合作伙伴。我们帮助供应商和买家建立联系，更高效地开展合作。",
+    "allRightsReserved": "© {year} Globy. 保留所有权利。",
+    "sourcingSolutionsTitle": "采购解决方案",
+    "b2bMarketplace": "B2B市场",
+    "requestForQuotation": "询价请求",
+    "unclaimedCargo": "无主货物",
+    "logisticsSolutionsTitle": "物流解决方案",
+    "freightCalculator": "运费计算器",
+    "loadCalculator": "装载计算器",
+    "containerShippingCosts": "集装箱运输费用",
+    "containerTracking": "集装箱追踪",
+    "companyTitle": "公司",
+    "aboutGloby": "关于Globy",
+    "contactUs": "联系我们",
+    "helpCenter": "帮助中心",
+    "resourcesTitle": "资源",
+    "industryInsights": "行业洞察",
+    "eventCalendar": "活动日历",
+    "opportunitiesTitle": "商机",
+    "forSuppliers": "供应商专区",
+    "forLogisticsProviders": "物流商专区",
+    "forBusinessEvents": "商务活动",
+    "terms": "条款",
+    "privacy": "隐私",
+    "cookies": "Cookie"
+  },
+  "common": {
+    "searchPlaceholder": "搜索...",
+    "noItems": "暂无内容。",
+    "noCategories": "暂无分类。请在 Strapi 中添加。",
+    "noResults": "未找到结果。"
+  },
+  "containers": {
+    "allSizes": "所有集装箱尺寸",
+    "description": "描述"
+  },
+  "trucks": {
+    "allSizes": "所有卡车尺寸",
+    "description": "描述"
+  },
+  "glossary": {
+    "showMore": "显示更多",
+    "showLess": "收起",
+    "noArticles": "暂无文章。"
+  },
+  "glossaryPage": {
+    "title": "国际货运术语表 | Globy",
+    "description": "在一个术语表中查看核心运输、物流和货运术语，了解国际贸易和货物运输中的常用概念。",
+    "heading": "国际货运术语表"
+  },
+  "helpCenterPage": {
+    "title": "首页 | Globy帮助中心",
+    "description": "查找Globy实用文章、贸易法规、物流指南，以及关于B2B市场、无人认领货物和采购请求的常见问题解答 | Globy"
+  },
+  "webinars": {
+    "pageTitle": "网络研讨会 | Globy",
+    "pageDescription": "参加我们的直播网络研讨会，或浏览点播回放，及时了解全球贸易、采购和物流的最新动态。",
+    "heading": "网络研讨会",
+    "subheading": "参加我们的直播网络研讨会，或观看点播回放，在全球贸易和物流领域保持领先。",
+    "upcoming": "即将举行的网络研讨会",
+    "past": "往期网络研讨会",
+    "noUpcoming": "暂无即将举行的网络研讨会，请稍后再来。",
+    "noPast": "暂无往期网络研讨会。",
+    "noWebinars": "暂无网络研讨会。",
+    "watchReplay": "观看回放",
+    "register": "注册",
+    "live": "正在直播",
+    "statusUpcoming": "即将举行",
+    "statusPast": "点播",
+    "backToWebinars": "返回网络研讨会",
+    "dateLabel": "日期",
+    "speakerLabel": "演讲者",
+    "aboutLabel": "关于本次网络研讨会",
+    "downloadSlides": "下载幻灯片",
+    "filterByProduct": "按产品",
+    "filterByAudience": "按受众",
+    "filterAll": "全部"
+  }
+}

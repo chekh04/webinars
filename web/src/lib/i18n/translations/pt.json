@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "allCategories": "Todas as categorias",
+    "home": "Início",
+    "helpCenter": "Central de Ajuda",
+    "marketplaceDesc": "Marketplace, onde você pode encontrar milhares de produtos de Fornecedores do mundo todo.",
+    "rfqDesc": "Obtenha as solicitações dos compradores e envie sua cotação. Encontre compradores com a Globy.",
+    "unclaimedCargoDesc": "Encontre e solicite remessas não coletadas a preços competitivos.",
+    "freightCalculatorDesc": "Estime rapidamente os custos de envio e os tempos de trânsito.",
+    "loadCalculatorDesc": "Estime facilmente a carga ideal do contêiner para suas remessas.",
+    "containerShippingCostsDesc": "Descubra os custos de envio de contêineres e as taxas de entrega.",
+    "trackingDesc": "Rastreie seus contêineres em tempo real com facilidade.",
+    "resourcesCompany": "Empresa",
+    "resourcesNews": "Notícias, Artigos e Eventos",
+    "aboutGlobyDesc": "Saiba o que fazemos e como ajudamos as empresas.",
+    "contactUsDesc": "Obtenha ajuda ou compartilhe seus comentários com nossa equipe.",
+    "industryInsightsDesc": "Leia artigos e notícias personalizados para o setor.",
+    "tradeShowsDesc": "Feiras comerciais, exposições e outros eventos para sua empresa.",
+    "logisticsOverview": "Visão Geral de Logística",
+    "backToMenu": "Voltar ao Menu"
+  },
+  "header": {
+    "signIn": "Entrar",
+    "logOut": "Sair",
+    "messages": "Mensagens",
+    "notifications": "Notificações",
+    "settings": "Configurações",
+    "workspace": "Meu espaço de trabalho",
+    "buyerSpace": "Espaço para compradores",
+    "sellerSpace": "Espaço do vendedor"
+  },
+  "footer": {
+    "copyright": "© {year} Central de Ajuda. Todos os direitos reservados.",
+    "privacyPolicy": "Política de Privacidade",
+    "termsOfService": "Termos de Serviço",
+    "contact": "Contato",
+    "description": "Seu parceiro de confiança em comércio global e logística. Ajudamos fornecedores e compradores a se conectar e trabalhar com mais eficiência.",
+    "allRightsReserved": "© {year} Globy. Todos os direitos reservados.",
+    "sourcingSolutionsTitle": "Soluções de sourcing",
+    "b2bMarketplace": "Marketplace B2B",
+    "requestForQuotation": "Solicitação de cotação",
+    "unclaimedCargo": "Carga não reclamada",
+    "logisticsSolutionsTitle": "Soluções logísticas",
+    "freightCalculator": "Calculadora de frete",
+    "loadCalculator": "Calculadora de carga",
+    "containerShippingCosts": "Custos de envio de contêiner",
+    "containerTracking": "Rastreamento de contêiner",
+    "companyTitle": "Empresa",
+    "aboutGloby": "Sobre a Globy",
+    "contactUs": "Fale conosco",
+    "helpCenter": "Central de ajuda",
+    "resourcesTitle": "Recursos",
+    "industryInsights": "Tendências do setor",
+    "eventCalendar": "Calendário de eventos",
+    "opportunitiesTitle": "Oportunidades",
+    "forSuppliers": "Para fornecedores",
+    "forLogisticsProviders": "Para operadores logísticos",
+    "forBusinessEvents": "Para eventos empresariais",
+    "terms": "Termos",
+    "privacy": "Privacidade",
+    "cookies": "Cookies"
+  },
+  "common": {
+    "searchPlaceholder": "Pesquisar...",
+    "noItems": "Nenhum item ainda.",
+    "noCategories": "Nenhuma categoria ainda. Adicione no Strapi.",
+    "noResults": "Nenhum resultado encontrado."
+  },
+  "containers": {
+    "allSizes": "Todos os Tamanhos de Contêiner",
+    "description": "Descrição"
+  },
+  "trucks": {
+    "allSizes": "Todos os Tamanhos de Caminhão",
+    "description": "Descrição"
+  },
+  "glossary": {
+    "showMore": "Mostrar Mais",
+    "showLess": "Mostrar Menos",
+    "noArticles": "Nenhum artigo ainda."
+  },
+  "glossaryPage": {
+    "title": "Glossário de transporte internacional | Globy",
+    "description": "Explore termos essenciais de transporte, logística e carga em um só glossário. Encontre definições claras para comércio internacional.",
+    "heading": "Glossário de transporte internacional"
+  },
+  "helpCenterPage": {
+    "title": "Início | Central de Ajuda Globy",
+    "description": "Encontre artigos úteis da Globy, regulamentos comerciais, guias de logística e respostas a perguntas comuns sobre mercado B2B, carga não reclamada e solicitações de fornecimento | Globy"
+  },
+  "webinars": {
+    "pageTitle": "Webinars | Globy",
+    "pageDescription": "Participe dos nossos webinars ao vivo ou explore nossa biblioteca de gravações sob demanda para se manter informado sobre comércio global, fornecimento e logística.",
+    "heading": "Webinars",
+    "subheading": "Participe dos nossos webinars ao vivo ou assista às gravações sob demanda para se manter à frente no comércio global e na logística.",
+    "upcoming": "Próximos webinars",
+    "past": "Webinars anteriores",
+    "noUpcoming": "Nenhum webinar programado no momento. Volte em breve.",
+    "noPast": "Ainda não há webinars anteriores.",
+    "noWebinars": "Ainda não há webinars.",
+    "watchReplay": "Assistir gravação",
+    "register": "Inscrever-se",
+    "live": "Ao vivo",
+    "statusUpcoming": "Em breve",
+    "statusPast": "Sob demanda",
+    "backToWebinars": "Voltar aos webinars",
+    "dateLabel": "Data",
+    "speakerLabel": "Palestrante",
+    "aboutLabel": "Sobre este webinar",
+    "downloadSlides": "Baixar slides",
+    "filterByProduct": "Por produto",
+    "filterByAudience": "Por público",
+    "filterAll": "Todos"
+  }
+}
