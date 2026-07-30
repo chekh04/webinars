@@ -6,9 +6,10 @@ RUN apk add --no-cache build-base gcc autoconf automake zlib-dev libpng-dev bash
 RUN npm install -g node-gyp
 WORKDIR /app
 COPY package.json ./
-# Railway's Dockerfile validator rejects cache mounts without an explicit id.
-RUN --mount=type=cache,id=npm-builder,target=/root/.npm \
-    npm install
+# No BuildKit cache mount: Railway only accepts ids prefixed with its own cacheKey
+# (s/<service-id>-…), which would pin this Dockerfile to one service. Layer caching on
+# an unchanged package.json covers the same ground.
+RUN npm install
 COPY . .
 ENV NODE_ENV=production
 RUN npm run build && mkdir -p public
@@ -23,8 +24,7 @@ USER node
 WORKDIR /app
 
 COPY --chown=node:node package.json ./
-RUN --mount=type=cache,id=npm-runner,target=/home/node/.npm,uid=1000,gid=1000 \
-    npm install --omit=dev
+RUN npm install --omit=dev
 
 COPY --chown=node:node --from=builder /app/dist ./dist
 COPY --chown=node:node --from=builder /app/dist/config ./config
